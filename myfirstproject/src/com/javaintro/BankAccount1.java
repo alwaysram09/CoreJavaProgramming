@@ -1,0 +1,32 @@
+package com.javaintro;
+
+public class BankAccount1 {
+
+	long accNo =6303399898L;
+	String name="Ram";
+	long mobile=7288825723L;
+	String ifscCode="ICICB00C12";
+	long bal=45000;
+	
+	//long accountno=7095265723L;
+	String holdername="Shiva";
+	long mobileno=9944558821L;
+	String ifsc="PNB08DF629";
+	long balance=98000;
+	
+	
+public static void main(String[] args) {
+	BankAccount1 b=new BankAccount1();
+	System.out.println(b.accNo);
+	System.out.println(b.name);
+	System.out.println(b.mobile);
+	System.out.println(b.ifscCode);
+	System.out.println(b.bal);
+	System.out.println("**************************");
+	System.out.println(b.accNo+1);
+	System.out.println(b.holdername);
+	System.out.println(b.mobileno);
+	System.out.println(b.ifsc);
+	System.out.println(b.balance);
+}
+}
